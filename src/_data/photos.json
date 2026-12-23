@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "1",
+    "title": "Exam Form Submission for 7th Semester",
+    "category": "College",
+    "location": "Techno India (Hooghly Campus)",
+    "date": "DEC 2026",
+    "image": "/assets/images/20261222-114558.jpg"
+  },
+  {
+    "id": "2",
+    "title": "Exam Form Submission for 7th Semester",
+    "category": "College",
+    "location": "Techno India (Hooghly Campus)",
+    "date": "DEC 2026",
+    "image": "/assets/images/20261222-114325.jpg"
+  },
+  {
+    "id": "3",
+    "title": "3rd Semester after Last Examination",
+    "category": "College",
+    "location": "Techno India (Hooghly Campus)",
+    "date": "JUN 2025",
+    "image": "/assets/images/20250611-131344.jpg"
+  },
+  {
+    "id": "4",
+    "title": "Just a selfie",
+    "category": "College",
+    "location": "Techno India Hooghly (Campus)",
+    "date": "APR 2026",
+    "image": "/assets/images/20260408-132306.jpg"
+  },
+  {
+    "id": "5",
+    "title": "A Random College Group Selfie",
+    "category": "College",
+    "location": "Techno India (Hooghly Campus)",
+    "date": "AUG 2026",
+    "image": "/assets/images/20260819-140827.jpg"
+  }
+]
