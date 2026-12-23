@@ -2,66 +2,30 @@
   "name": "Rounak Saha",
   "role": "Full-Stack Engineer & Tech YouTuber",
   "location": "Bengaluru, India",
-  "title": "Rounak Saha \u00b7 Full-Stack Engineer & Content Creator",
+  "title": "Rounak Saha · Full-Stack Engineer & Content Creator",
   "description": "Developer portfolio and digital garden of Rounak Saha. Building scalable web systems, developer tooling, and sharing engineering tutorials on YouTube.",
   "url": "https://rounaksaha005.github.io",
   "avatar": "/assets/images/me.jpeg",
   "author": {
     "name": "Rounak Saha",
-    "email": "rounak@example.com",
+    "email": "rounaksaha.work05@gmail.com",
     "github": "https://github.com/RounakSaha005",
     "linkedin": "https://www.linkedin.com/in/rounak-saha-005-work/",
     "youtube": "https://www.youtube.com/@OnePlayerOdyssey-05",
     "twitter": "https://twitter.com/rounaksaha"
   },
-  "socialLinks": [
-    {
-      "platform": "Email",
-      "url": "mailto:rounak@example.com",
-      "icon": "ph-envelope"
-    },
-    {
-      "platform": "X / Twitter",
-      "url": "https://twitter.com/rounaksaha",
-      "icon": "ph-x-logo"
-    },
-    {
-      "platform": "LinkedIn",
-      "url": "https://www.linkedin.com/in/rounak-saha-005-work/",
-      "icon": "ph-linkedin-logo"
-    },
-    {
-      "platform": "YouTube",
-      "url": "https://www.youtube.com/@OnePlayerOdyssey-05",
-      "icon": "ph-youtube-logo"
-    },
-    {
-      "platform": "GitHub",
-      "url": "https://github.com/RounakSaha005",
-      "icon": "ph-github-logo"
-    }
-  ],
   "youtubeChannel": {
     "url": "https://www.youtube.com/@OnePlayerOdyssey-05",
-    "channelId": "UC1Qu8R-nWQfdikEHrZTfPjQ",
     "handle": "@OnePlayerOdyssey-05",
     "subscribers": "195 subscribers"
   },
   "skills": [
-    "TypeScript",
-    "JavaScript",
     "Python",
-    "Rust",
-    "Go",
     "React",
-    "Next.js",
     "Eleventy",
     "Tailwind CSS",
     "daisyUI",
-    "Node.js",
     "PostgreSQL",
-    "Docker",
-    "Cloudflare",
     "Vercel"
   ],
   "navigation": [
