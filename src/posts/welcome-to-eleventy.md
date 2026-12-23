@@ -1,7 +1,8 @@
 ---
 title: Welcome to My New Digital Space
-description: Architectural notes on building a minimal, high-performance
-  developer portfolio with Eleventy v3, Tailwind CSS v4, and daisyUI.
+description: >-
+  Architectural notes on building a minimal, high-performance developer
+  portfolio with Eleventy v3, Tailwind CSS v4, and daisyUI.
 date: 2026-10-29
 image: /assets/images/20260120125709.jpg
 tags:
@@ -17,10 +18,6 @@ Welcome to my new digital space! This site is statically generated using **Eleve
 As a developer and creator, my portfolio needs to reflect the same care, performance, and attention to detail that I put into production software. Many modern developer portfolios suffer from excessive client-side JavaScript, slow hydration times, and visual clutter.
 
 My goal with this rebuild was to adopt a craftsmanship approach: clean editorial layout, clear architectural dotted gridlines, soft eye-friendly themes, and instant sub-second page delivery.
-
-![Static Site Generation Pipeline Architecture with Eleventy v3 and Tailwind CSS v4](/assets/images/eleventy-architecture.svg)
-
-Fig 01 // Pipeline flow: Markdown sources compiled by Eleventy v3 + PostCSS into pure static HTML in under 0.8 seconds.
 
 ## Architecture and Stack
 
@@ -40,7 +37,7 @@ Every visual element is designed for legibility and aesthetic balance:
 - **Geist Mono**: Applied to navigation links, action buttons, metadata chips, and code snippets for technical clarity.
 - **Dotted Blueprint Rules**: All structural boundaries use 1px dotted lines (`border-dotted`), providing subtle architectural framing.
 
-## Code Samples & Build Pipeline
+## Code Samples &amp; Build Pipeline
 
 Here is the PostCSS and Tailwind compilation hook configured in `eleventy.config.js`:
 
@@ -90,11 +87,7 @@ The architectural CSS styles providing the dotted blueprint theme:
 
 Building with static primitives yields remarkable performance characteristics:
 
-![Google Lighthouse 100/100 Audit Scores across Performance, Accessibility, Best Practices, and SEO](/assets/images/lighthouse-score.svg)
-
-Fig 02 // Production audit: Flawless 100/100 across all 4 Lighthouse audit categories with 0.2s First Contentful Paint.
-
-- **First Contentful Paint (FCP)**: < 0.2s on mobile networks.
+- **First Contentful Paint (FCP)**: &lt; 0.2s on mobile networks.
 - **Cumulative Layout Shift (CLS)**: Exactly 0.000 across all viewports.
 - **Build Time**: Compiles all 12+ pages and CSS assets in under **0.8 seconds**.
 
