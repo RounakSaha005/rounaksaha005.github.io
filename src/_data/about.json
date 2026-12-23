@@ -1,12 +1,20 @@
 {
   "title": "About Me",
-  "subtitle": "Background, engineering focus, and tools.",
-  "bio1": "I'm Rounak Saha, a software engineer and digital creator based in Bangalore, India. I specialize in building performant, accessible web systems, static architectures, and edge services.",
-  "bio2": "Alongside software development, I create gameplay walkthroughs, story games, and gaming videos on YouTube at <strong>@OnePlayerOdyssey-05</strong> (One Player Odyssey).",
+  "subtitle": "Gamer, Creator, Streamer, Student, TechSavvy",
+  "bio1": "I'm Rounak Saha, a BCA student at Techno India (Hooghly Campus), passionate about Backend Development, Cloud Computing, and Software Engineering. I work with Python, C, Java, AWS, and SAP technologies. I enjoy learning new technologies, solving problems, and building practical projects. My goal is to become a skilled Backend Developer and contribute to impactful software solutions.",
+  "bio2": "Hey players! Swagat hai One Player Odyssey YouTube Channel mein.\nMain hoon Rounak, aur yahan aapko milega engaging gaming content with Hindi commentary.\n\nMujhe single-player aur story-driven games khelna bohot pasand hai, isliye iss channel par aapko unhi games ka main focus dekhne ko milega,  exploring stories, characters aur epic gaming journeys.\n\nLekin kabhi-kabhi hum multiplayer games mein bhi jump karenge, toh uss type ka content bhi expect kar sakte ho.\n\nIske saath-saath channel par aapko fun gaming Shorts aur highlights bhi milte rahenge.\n\nToh der kis baat ki, players?\nChannel ko subscribe karo aur chalo saath milke start karte hain ek aur gaming adventure on One Player Odyssey.",
   "tools": [
-    "MacBook Pro M3 Max \u00b7 Dell UltraSharp 38\" Curved",
-    "Keychron Q1 Pro \u00b7 Logitech MX Master 3S",
-    "Sony A7IV \u00b7 Shure SM7B \u00b7 DaVinci Resolve Studio",
-    "Cursor / VS Code \u00b7 Ghostty Terminal \u00b7 Figma"
+    "Laptop: HP Victus 15",
+    "CPU: AMD Ryzen 5 7535HS",
+    "GPU: Nvidia GeForce RTX 2050 (4GB)",
+    "RAM: 16GB DDR5",
+    "Monitor: Dell 24 inch Monitor (S2421HN)",
+    "Keyboard: Ant Esports KM1600 (Combo)",
+    "Mouse: Ant Esports KM1600 (Combo)",
+    "Headphones: Cosmic Byte H3",
+    "Mic: Maono AU-400",
+    "Photo Editing Software Used: Affinity",
+    "Video Editing Software Used: DaVinci Resolve",
+    "Video Recording Software Used: OBS Studio"
   ]
 }
