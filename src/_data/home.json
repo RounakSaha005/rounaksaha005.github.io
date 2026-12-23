@@ -4,7 +4,7 @@
   "socialLinks": [
     {
       "platform": "Email",
-      "url": "mailto:rounak@example.com",
+      "url": "mailto:rounaksaha.work05@gmail.com",
       "icon": "ph-envelope"
     },
     {
@@ -27,13 +27,5 @@
       "url": "https://github.com/RounakSaha005",
       "icon": "ph-github-logo"
     }
-  ],
-  "featuredWork": {
-    "company": "AWS Academy",
-    "role": "Intern",
-    "period": "Jul 2025 - Jan 2026",
-    "initial": "AWS",
-    "description": "At AWS Internship, I learned how to use AWS features and services",
-    "image": "/assets/images/792324028179447294342996117902266739707325023n.webp"
-  }
+  ]
 }
